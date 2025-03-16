@@ -1,4 +1,9 @@
 ### Tiers versions changelogs
 
-- Version 1.0.0:  
+- Version 0.1.0:  
 > - Initial version  
+
+- Version 0.2.0:  
+> - Performance improvment: nametag building is only done if the player nametag changes  
+> - Modified mod icon  
+> - Modified pack icon  
