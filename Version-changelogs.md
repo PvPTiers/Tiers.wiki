@@ -14,5 +14,8 @@
 - Version 0.2.2:  
 > - Small fixes and improvments: added Middle East region, added screen scaling and moving related to the window scale (to improve), fixed showing retired tiers as peaks in result screen  
 
-- Version 0.2.2_1.21-1.21.1:  
-> - Version 0.2.2 for 1.21 and 1.21.1
+- Version 0.2.3 (unreleased):
+> - Added branches to the repository and updated the namescheme to: version_'minecraft version range'
+
+- Version 0.3.0:
+> - Added the option to modify all sorts of -text- colors with the texturepack
