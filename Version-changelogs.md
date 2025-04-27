@@ -19,3 +19,9 @@
 
 - Version 0.3.0:
 > - Added the option to modify all sorts of -text- colors with the texturepack
+
+- Version 0.3.1:
+> - Fixed crash with not-standard player names
+> - Modified MCTIERSIO's vanilla to "crystal"
+> - Added DeBuff for SUBTIERSNET
+> - Removed Iron Pot for SUBTIERSNET
