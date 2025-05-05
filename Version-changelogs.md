@@ -25,3 +25,8 @@
 > - Modified MCTIERSIO's vanilla to "crystal"
 > - Added DeBuff for SUBTIERSNET
 > - Removed Iron Pot for SUBTIERSNET
+
+- Version 0.3.2:
+> - Fixed crashes with old config files
+> - Added 'Classic' styled texture pack
+> - Re-ported for 1.20.1 / 1.20.4
