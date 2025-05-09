@@ -32,5 +32,6 @@
 > - Re-ported for 1.20.1 / 1.20.4
 
 - Version 0.3.3:
+> - Updated dependecies
 > - Fixed crashes under certain conditions
 > - Fixed requesting / fetching issues. Now players will be queued and timeouted a certain amount of times before being categorized as 'Timeouted' or 'Not Found'
