@@ -35,3 +35,6 @@
 > - Updated dependecies
 > - Fixed crashes under certain conditions
 > - Fixed requesting / fetching issues. Now players will be queued and timeouted a certain amount of times before being categorized as 'Timeouted' or 'Not Found'
+
+- Version 0.3.4:
+> - Added keybinds to cycle between right and left selected gamemodes
