@@ -38,3 +38,6 @@
 
 - Version 0.3.4:
 > - Added keybinds to cycle between right and left selected gamemodes
+
+- Version 0.3.5 and 0.3.3.1_1.19-1.19.4:
+> - Modified Mojang API from "https://api.mojang.com/users/profiles/minecraft/<player name>" to "https://api.minecraftservices.com/minecraft/profile/lookup/name/<player name>", because of an API 403 error ([Mojang API wiki](https://minecraft.wiki/w/Mojang_API) - [Mojira issue](https://bugs.mojang.com/browse/WEB/issues/WEB-7591))
