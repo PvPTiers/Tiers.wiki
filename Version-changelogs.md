@@ -53,3 +53,4 @@
 > - Added "config" and "toggle" suggestions to the /tiers command
 > - Code clarity improvments
 > - Changed cache path to ".minecraft/cache/Tiers/"
+> - Now /tiers suggests player names without case-sentisitive input
