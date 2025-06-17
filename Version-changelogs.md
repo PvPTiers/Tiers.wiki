@@ -41,3 +41,15 @@
 
 - Version 0.3.5 and 0.3.3.1_1.19-1.19.4:
 > - Modified Mojang API from "https://api.mojang.com/users/profiles/minecraft/<player name>" to "https://api.minecraftservices.com/minecraft/profile/lookup/name/<player name>", because of an API 403 error ([Mojang API wiki](https://minecraft.wiki/w/Mojang_API) - [Mojira issue](https://bugs.mojang.com/browse/WEB/issues/WEB-7591))
+
+- Version 0.4.0:
+> - Fixed all API issues
+> - Modified PlayerSearchResultScreen to fit smaller GUI scales (to improve)
+> - Added real and config-matching nametag on top of PlayerSearchResultScreen
+> - Added player and nametag preview in ConfigScreen
+> - Modified ConfigScreen options, buttons and layouts
+> - Added auto-detect kit feature. Press a keybind to detect the current kit and set that as the active gamemode
+> - Added custom UserAgent
+> - Added "config" and "toggle" suggestions to the /tiers command
+> - Code clarity improvments
+> - Changed cache path to ".minecraft/cache/Tiers/"
