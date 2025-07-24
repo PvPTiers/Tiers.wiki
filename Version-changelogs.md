@@ -62,3 +62,4 @@
 > - README changes
 > - Updated dependencies
 > - Now player images will be only downloaded on explicit /tiers requests
+> - Dropped 1.21.5 support (No active user request and would require another separate version)
