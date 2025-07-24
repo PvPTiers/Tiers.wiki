@@ -54,3 +54,11 @@
 > - Code clarity improvments
 > - Changed cache path to ".minecraft/cache/Tiers/"
 > - Now /tiers suggests player names without case-sentisitive input
+
+- Version 0.4.1:
+> - Removed autokit feature chat warning
+> - Fixed minecraft detecting
+> - Introduced  anonymous user agent -> modify anonymousUserAgent from false to true in .minecraft/config/Tiers.json
+> - README changes
+> - Updated dependencies
+> - Now player images will be only downloaded on explicit /tiers requests
