@@ -66,5 +66,6 @@
 
 - Version 0.4.2:
 > - Updated dependencies
+> - Updated mctiers.io url to pvptiers.com 
 > - Removed user agent from tierlist requests: pvptiers is blocking Tiers requests, this is a temporary fix
 > - Lowered user agent verbosity
