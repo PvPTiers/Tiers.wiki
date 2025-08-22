@@ -69,3 +69,11 @@
 > - Updated mctiers.io url to pvptiers.com 
 > - Removed user agent from tierlist requests: pvptiers is blocking Tiers requests, this is a temporary fix
 > - Lowered user agent verbosity
+
+- Version 0.5.0:
+> - Updated dependencies
+> - Full PvPTiers rebranding
+> - Player skin image rendering issue fixed
+> - Texture pack changes: now there are 3 packs with different styles
+> - Now if a player is not in the same world, the nametag won't remember colors / extra server stuff
+> - Small fixes / improvements
