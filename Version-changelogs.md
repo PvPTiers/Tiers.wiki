@@ -1,5 +1,7 @@
 ### Tiers versions changelogs
 
+To better acknowledge in-depth changes, see [invividual commits](https://github.com/Flavio6561/Tiers/commits/master/)
+
 - Version 0.1.0:  
 > - Initial version  
 
