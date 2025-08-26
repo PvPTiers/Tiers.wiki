@@ -59,7 +59,7 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 
 - Version 0.4.1:
 > - Removed autokit feature chat warning
-> - Fixed minecraft detecting
+> - Fixed subtiers minecart detecting
 > - Introduced  anonymous user agent -> modify anonymousUserAgent from false to true in .minecraft/config/Tiers.json
 > - README changes
 > - Updated dependencies
