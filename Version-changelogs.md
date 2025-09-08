@@ -79,3 +79,15 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Texture pack changes: now there are 3 packs with different styles
 > - Now if a player is not in the same world, the nametag won't remember colors / extra server stuff
 > - Small fixes / improvements
+
+
+- Version 0.6.0 (to be released):
+> - Updated dependencies
+> - Added the ability to change icons and colors directly in the config menu
+> - Changed the way you change right and left providers
+> - Now cycle buttons will dissappear if nothing is on that side
+> - Added "Update" button in the player search result screen
+> - Added a waring toast when the player name has been changed recently and Tiers displays old tiers
+> - Added keybind to open the nearest player profile
+> - Fixed a bug where invalid names would still open the search result screen for some frames
+> - Small fixes / improvements
