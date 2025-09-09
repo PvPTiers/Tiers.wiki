@@ -81,7 +81,7 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Small fixes / improvements
 
 
-- Version 0.6.0 (to be released):
+- Version 0.6.0:
 > - Updated dependencies
 > - Added the ability to change icons and colors directly in the config menu
 > - Changed the way you change right and left providers
@@ -90,4 +90,5 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Added a waring toast when the player name has been changed recently and Tiers displays old tiers
 > - Added keybind to open the nearest player profile
 > - Fixed a bug where invalid names would still open the search result screen for some frames
+> - Now the config screen and player search result screen look good on high gui scale
 > - Small fixes / improvements
