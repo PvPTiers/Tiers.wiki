@@ -92,4 +92,3 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Fixed a bug where invalid names would still open the search result screen for some frames
 > - Now the config screen and player search result screen look good on high gui scale
 > - Small fixes / improvements
-> - Stopped < 1.21 support. New versions for 1.20.1 and 1.20.3-1.20.4 will be released only for fixes
