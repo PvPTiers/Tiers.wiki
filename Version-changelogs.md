@@ -98,3 +98,5 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Added auto kit detect feature
 > - Changed position of the cycle profile button in the config screen
 > - Changed default player profile to ItzRealMe (with "made up" tiers to better showcase the colors)
+> - Now < 1.21.1 lunar versions display properly the nametag
+> - Small fixes / improvements
