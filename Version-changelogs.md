@@ -92,3 +92,9 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Fixed a bug where invalid names would still open the search result screen for some frames
 > - Now the config screen and player search result screen look good on high gui scale
 > - Small fixes / improvements
+
+- Version 0.6.1:
+> - Removed the anonymous user agent
+> - Added auto kit detect feature
+> - Changed position of the cycle profile button in the config screen
+> - Changed default player profile to ItzRealMe (with "made up" tiers to better showcase the colors)
