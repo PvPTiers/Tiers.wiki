@@ -100,3 +100,9 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Changed default player profile to ItzRealMe (with "made up" tiers to better showcase the colors)
 > - Now < 1.21.1 lunar versions display properly the nametag
 > - Small fixes / improvements
+
+- Version 0.6.2:
+> - Added 1.21.9 and 1.21.10 support
+> - Updated dependencies
+> - Now /tiers toggles the mod properly again (shows message)
+> - Remove accidental debug log at launch
