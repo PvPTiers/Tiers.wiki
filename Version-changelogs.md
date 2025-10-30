@@ -106,3 +106,8 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Updated dependencies
 > - Now /tiers toggles the mod properly again (shows message)
 > - Remove accidental debug log at launch
+
+- Version 0.6.3 (to be released):
+> - Updated dependencies
+> - Added toggle tab feature: now you can see people's tiers on the tab screen
+> - Added support for non-vanilla nametags: now Tiers works properly in servers like pvpclub and stray
