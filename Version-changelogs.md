@@ -111,3 +111,12 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Updated dependencies
 > - Added toggle tab feature: now you can see people's tiers on the tab screen
 > - Added support for non-vanilla nametags: now Tiers works properly in servers like pvpclub and stray
+
+- Version 0.6.4:
+> - Updated dependencies
+> - Tiers on tab is now on by default
+> - Improved bug status (Tiers rendering tiers info on Text (floating server leaderboard for ex.) with multiple player names) (still to be fixed)
+> - You can now reload your own profile if it did not load correctly on launch. (by clicking the error button on the config screen)
+> - Modified "/tiers config" and "/tiers toggle" to "/tiers -config" and "/tiers -toggle"
+> - Added "/tiers -clear" to clear player cache
+> - Added "/tiers -help" to display info help and copy into the clipboard useful debug information
