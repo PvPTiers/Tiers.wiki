@@ -113,6 +113,7 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Added support for non-vanilla nametags: now Tiers works properly in servers like pvpclub and stray
 
 - Version 0.6.4:
+> - Added 1.21.11 support. 1.20.1 and 1.20.3-1.20.4 are now discontinued. Updates will be only released for bugfixes
 > - Updated dependencies
 > - Tiers on tab is now on by default
 > - Improved bug status (Tiers rendering tiers info on Text (floating server leaderboard for ex.) with multiple player names) (still to be fixed)
