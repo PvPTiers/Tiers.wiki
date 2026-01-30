@@ -121,3 +121,12 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Modified "/tiers config" and "/tiers toggle" to "/tiers -config" and "/tiers -toggle"
 > - Added "/tiers -clear" to clear player cache
 > - Added "/tiers -help" to display info help and copy into the clipboard useful debug information
+
+- Version 0.7.0:
+> - Added tiers in chat feature
+> - Modified config screen buttons for various toggles
+> - Now Tiers dispalys properly tiers without having to /tiers the player
+> - Updated dependencies
+> - From now on, releases will be version-indipendant. No more version ranges
+> - Implemented Modrinth auto-publish with gradle
+> - Renamed some settings and added a banner to let know about the version upgrade with some possibile config changes on first launch
