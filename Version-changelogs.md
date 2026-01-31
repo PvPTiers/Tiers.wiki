@@ -130,3 +130,8 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - From now on, releases will be version-indipendant. No more version ranges
 > - Implemented Modrinth auto-publish with gradle
 > - Renamed some settings and added a banner to let know about the version upgrade with some possibile config changes on first launch
+
+- Version 0.7.1:
+> - In singleplayer players don't have double tiers anymore (changed the approach of modifying nametags)
+> - Added some improvements to config upgrade from <=0.6.4
+> - Switched to mctiers.com's V2 API
