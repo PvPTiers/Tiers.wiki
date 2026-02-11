@@ -135,3 +135,9 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - In singleplayer players don't have double tiers anymore (changed the approach of modifying nametags)
 > - Added some improvements to config upgrade from <=0.6.4
 > - Switched to mctiers.com's V2 API
+
+- Version 0.7.2:
+> - Fixed crash on start caused by having Turkish as global language
+> - Renamed SUBTIERS_DIAMOND_SURVIVAL to SUBTIERS_DIAMOND_VANILLA
+> - Fixed a bug where in some non-vanilla servers clients would crash due to 0.7.1 "new" nametag mixins
+> - Updated dependencies
