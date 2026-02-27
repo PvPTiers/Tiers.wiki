@@ -141,3 +141,11 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Renamed SUBTIERS_DIAMOND_SURVIVAL to SUBTIERS_DIAMOND_VANILLA
 > - Fixed a bug where in some non-vanilla servers clients would crash due to 0.7.1 "new" nametag mixins
 > - Updated dependencies
+
+- Version 0.7.3:
+> - Fixed icons colors in chat: now they're not tinted if nearby Text is
+> - Fixed out of memory error caused by a bug that made nametags bigger and bigger (full of " ") with time
+> - Improved performance with the autokit detect feature
+> - Improved performance when having the tablist open
+> - Added a proper debug tool. "/tiers -debug" to create a debug report
+> - Updated dependencies
