@@ -149,3 +149,8 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Improved performance when having the tablist open
 > - Added a proper debug tool. "/tiers -debug" to create a debug report
 > - Updated dependencies
+
+- Version 0.7.4+26.1+alpha:
+> - Added -some- features coming in 0.8.0
+> - Removed yarn mappings
+> - Updated dependencies
