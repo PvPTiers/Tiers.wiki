@@ -125,9 +125,9 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 - Version 0.7.0:
 > - Added tiers in chat feature
 > - Modified config screen buttons for various toggles
-> - Now Tiers dispalys properly tiers without having to /tiers the player
+> - Now Tiers displays properly tiers without having to /tiers the player
 > - Updated dependencies
-> - From now on, releases will be version-indipendant. No more version ranges
+> - From now on, releases will be version-independent. No more version ranges
 > - Implemented Modrinth auto-publish with gradle
 > - Renamed some settings and added a banner to let know about the version upgrade with some possibile config changes on first launch
 
@@ -154,3 +154,12 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Added -some- features coming in 0.8.0
 > - Removed yarn mappings
 > - Updated dependencies
+
+- Version 0.8.0:
+> - Updated dependencies
+> - Optimized various performance aspects
+> - Added a profile recover system: if servers are down, Tiers will try, when the outage is gone, to automatically re-search previously failed requests. This should prevent any kind of bad cached players (no tiers are shown because joined world when services were down)
+> - You can now request real-time tierlist profile updates (especially from PvPTiers) with the new 3 update buttons in the player search result screen
+> - Added a new report button showing in the player search result screen in case of an API issue
+> - added "/tiers -status": see requests stats
+> - Now all tiers show properly under certain conditions
