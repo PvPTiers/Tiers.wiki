@@ -163,3 +163,8 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Added a new report button showing in the player search result screen in case of an API issue
 > - added "/tiers -status": see requests stats
 > - Now all tiers show properly under certain conditions
+
+- Version 0.8.1:
+> - Removed MCTIERS and SUBTIERS. This is due to the recent MCTIERS situation. SUBTIERS will probably be re-added in a future update with tierlists such as the Italian Official Tierlist
+> - Updated dependencies
+> - Added NameMC button on the bottom right corner of the player search result screen
