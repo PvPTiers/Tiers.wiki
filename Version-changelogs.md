@@ -1,50 +1,50 @@
-### Tiers versions changelogs
+# Tiers version changelogs
 
 To better acknowledge in-depth changes, see [invividual commits](https://github.com/Flavio6561/Tiers/commits/master/)
 
-- Version 0.1.0:  
-> - Initial version  
+#### Version 0.1.0:
+> - Initial version
 
-- Version 0.2.0:  
-> - Performance improvment: nametag building is only done if the player nametag changes  
-> - Modified mod icon  
-> - Modified pack icon  
+#### Version 0.2.0:
+> - Performance improvment: nametag building is only done if the player nametag changes
+> - Modified mod icon
+> - Modified pack icon
 
-- Version 0.2.1:  
+#### Version 0.2.1:
 > - Fixed nametag bug: now text from other mods (as Totem Counter) will be appended and not ignored
 
-- Version 0.2.2:  
-> - Small fixes and improvments: added Middle East region, added screen scaling and moving related to the window scale (to improve), fixed showing retired tiers as peaks in result screen  
+#### Version 0.2.2:
+> - Small fixes and improvments: added Middle East region, added screen scaling and moving related to the window scale (to improve), fixed showing retired tiers as peaks in result screen
 
-- Version 0.2.3 (unreleased):
+#### Version 0.2.3 (unreleased):
 > - Added branches to the repository and updated the namescheme to: version_'minecraft version range'
 
-- Version 0.3.0:
+#### Version 0.3.0:
 > - Added the option to modify all sorts of -text- colors with the texturepack
 
-- Version 0.3.1:
+#### Version 0.3.1:
 > - Fixed crash with not-standard player names
 > - Modified MCTIERSIO's vanilla to "crystal"
 > - Added DeBuff for SUBTIERSNET
 > - Removed Iron Pot for SUBTIERSNET
 
-- Version 0.3.2:
+#### Version 0.3.2:
 > - Fixed crashes with old config files
 > - Added 'Classic' styled texture pack
 > - Re-ported for 1.20.1 / 1.20.4
 
-- Version 0.3.3:
+#### Version 0.3.3:
 > - Updated dependecies
 > - Fixed crashes under certain conditions
 > - Fixed requesting / fetching issues. Now players will be queued and timeouted a certain amount of times before being categorized as 'Timeouted' or 'Not Found'
 
-- Version 0.3.4:
+#### Version 0.3.4:
 > - Added keybinds to cycle between right and left selected gamemodes
 
-- Version 0.3.5 and 0.3.3.1_1.19-1.19.4:
+#### Version 0.3.5 and 0.3.3.1_1.19-1.19.4:
 > - Modified Mojang API from "https://api.mojang.com/users/profiles/minecraft/<player name>" to "https://api.minecraftservices.com/minecraft/profile/lookup/name/<player name>", because of an API 403 error ([Mojang API wiki](https://minecraft.wiki/w/Mojang_API) - [Mojira issue](https://bugs.mojang.com/browse/WEB/issues/WEB-7591))
 
-- Version 0.4.0:
+#### Version 0.4.0:
 > - Fixed all API issues
 > - Modified PlayerSearchResultScreen to fit smaller GUI scales (to improve)
 > - Added real and config-matching nametag on top of PlayerSearchResultScreen
@@ -57,22 +57,22 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Changed cache path to ".minecraft/cache/Tiers/"
 > - Now /tiers suggests player names without case-sentisitive input
 
-- Version 0.4.1:
+#### Version 0.4.1:
 > - Removed autokit feature chat warning
 > - Fixed subtiers minecart detecting
-> - Introduced  anonymous user agent -> modify anonymousUserAgent from false to true in .minecraft/config/Tiers.json
+> - Introduced anonymous user agent -> modify anonymousUserAgent from false to true in .minecraft/config/Tiers.json
 > - README changes
 > - Updated dependencies
 > - Now player images will be only downloaded on explicit /tiers requests
 > - Dropped 1.21.5 support (No active user request and would require another separate version)
 
-- Version 0.4.2:
+#### Version 0.4.2:
 > - Updated dependencies
 > - Updated mctiers.io url to pvptiers.com 
 > - Removed user agent from tierlist requests: pvptiers is blocking Tiers requests, this is a temporary fix
 > - Lowered user agent verbosity
 
-- Version 0.5.0:
+#### Version 0.5.0:
 > - Updated dependencies
 > - Full PvPTiers rebranding
 > - Player skin image rendering issue fixed
@@ -81,7 +81,7 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Small fixes / improvements
 
 
-- Version 0.6.0:
+#### Version 0.6.0:
 > - Updated dependencies
 > - Added the ability to change icons and colors directly in the config menu
 > - Changed the way you change right and left providers
@@ -93,7 +93,7 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Now the config screen and player search result screen look good on high gui scale
 > - Small fixes / improvements
 
-- Version 0.6.1:
+#### Version 0.6.1:
 > - Removed the anonymous user agent
 > - Added auto kit detect feature
 > - Changed position of the cycle profile button in the config screen
@@ -101,18 +101,18 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Now < 1.21.1 lunar versions display properly the nametag
 > - Small fixes / improvements
 
-- Version 0.6.2:
+#### Version 0.6.2:
 > - Added 1.21.9 and 1.21.10 support
 > - Updated dependencies
 > - Now /tiers toggles the mod properly again (shows message)
 > - Remove accidental debug log at launch
 
-- Version 0.6.3:
+#### Version 0.6.3:
 > - Updated dependencies
 > - Added toggle tab feature: now you can see people's tiers on the tab screen
 > - Added support for non-vanilla nametags: now Tiers works properly in servers like pvpclub and stray
 
-- Version 0.6.4:
+#### Version 0.6.4:
 > - Added 1.21.11 support. 1.20.1 and 1.20.3-1.20.4 are now discontinued. Updates will be only released for bugfixes
 > - Updated dependencies
 > - Tiers on tab is now on by default
@@ -122,7 +122,7 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Added "/tiers -clear" to clear player cache
 > - Added "/tiers -help" to display info help and copy into the clipboard useful debug information
 
-- Version 0.7.0:
+#### Version 0.7.0:
 > - Added tiers in chat feature
 > - Modified config screen buttons for various toggles
 > - Now Tiers displays properly tiers without having to /tiers the player
@@ -131,18 +131,18 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Implemented Modrinth auto-publish with gradle
 > - Renamed some settings and added a banner to let know about the version upgrade with some possibile config changes on first launch
 
-- Version 0.7.1:
+#### Version 0.7.1:
 > - In singleplayer players don't have double tiers anymore (changed the approach of modifying nametags)
 > - Added some improvements to config upgrade from <=0.6.4
 > - Switched to mctiers.com's V2 API
 
-- Version 0.7.2:
+#### Version 0.7.2:
 > - Fixed crash on start caused by having Turkish as global language
 > - Renamed SUBTIERS_DIAMOND_SURVIVAL to SUBTIERS_DIAMOND_VANILLA
 > - Fixed a bug where in some non-vanilla servers clients would crash due to 0.7.1 "new" nametag mixins
 > - Updated dependencies
 
-- Version 0.7.3:
+#### Version 0.7.3:
 > - Fixed icons colors in chat: now they're not tinted if nearby Text is
 > - Fixed out of memory error caused by a bug that made nametags bigger and bigger (full of " ") with time
 > - Improved performance with the autokit detect feature
@@ -150,12 +150,12 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Added a proper debug tool. "/tiers -debug" to create a debug report
 > - Updated dependencies
 
-- Version 0.7.4+26.1+alpha:
+#### Version 0.7.4+26.1+alpha:
 > - Added -some- features coming in 0.8.0
 > - Removed yarn mappings
 > - Updated dependencies
 
-- Version 0.8.0:
+#### Version 0.8.0:
 > - Updated dependencies
 > - Optimized various performance aspects
 > - Added a profile recover system: if servers are down, Tiers will try, when the outage is gone, to automatically re-search previously failed requests. This should prevent any kind of bad cached players (no tiers are shown because joined world when services were down)
@@ -164,7 +164,7 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - added "/tiers -status": see requests stats
 > - Now all tiers show properly under certain conditions
 
-- Version 0.8.1:
+#### Version 0.8.1:
 > - Removed MCTIERS and SUBTIERS. This is due to the recent MCTIERS situation. SUBTIERS will probably be re-added in a future update with tierlists such as the Italian Official Tierlist
 > - Updated dependencies
 > - Added NameMC button on the bottom right corner of the player search result screen
