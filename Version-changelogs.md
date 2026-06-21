@@ -169,7 +169,7 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Updated dependencies
 > - Added NameMC button on the bottom right corner of the player search result screen
 
-- Version 0.8.2:
+#### Version 0.8.2:
 > - 26.2 support
 > - Updated dependencies
 > - Removed the disable PvPTiers display button, as for now the mod only supports PvPTiers
