@@ -173,3 +173,7 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - 26.2 support
 > - Updated dependencies
 > - Removed the disable PvPTiers display button, as for now the mod only supports PvPTiers
+
+#### Version 0.8.3:
+> - Updated dependencies
+> - [#26](https://github.com/PvPTiers/Tiers/pull/26) merge. 26.2 shuts down properly: recovery threads are now daemon threads
