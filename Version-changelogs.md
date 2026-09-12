@@ -177,3 +177,8 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 #### Version 0.8.3:
 > - Updated dependencies
 > - [#26](https://github.com/PvPTiers/Tiers/pull/26) merge. 26.2 shuts down properly: recovery threads are now daemon threads
+
+#### Version 0.8.4:
+> - Updated dependencies
+> - Applied Modrinth Safety Change Request: src/client/java/com/tiers/TiersClient.java:430
+> - Now opening your player search result screen loads the player skin correctly
