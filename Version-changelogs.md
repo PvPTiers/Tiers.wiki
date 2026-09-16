@@ -182,3 +182,12 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Updated dependencies
 > - Applied Modrinth Safety Change Request: src/client/java/com/tiers/TiersClient.java:430
 > - Now opening your player search result screen loads the player skin correctly
+
+#### Version 0.9.0:
+> - Updated dependencies
+> - 26.3 support
+> - Multiple bug fixes
+> - Config screen restyle with new icons
+> - New reset settings button in config screen (and "/tiers -reset" command)
+> - Added region display next to the tier
+> - Added peak tiers (to show what rank a player peaked in the specified gamemode)
