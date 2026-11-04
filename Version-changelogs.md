@@ -191,3 +191,10 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - New reset settings button in config screen (and "/tiers -reset" command)
 > - Added region display next to the tier
 > - Added peak tiers (to show what rank a player peaked in the specified gamemode)
+
+#### Version 0.9.1:
+> - Updated dependencies
+> - Added mctiers (with .net instead of .com) and subtiers support back
+> - Improved error logs and fixed flooding
+> - Added Discord profile button in player search result screen (taken from mctiers api)
+> - Improved retry strategies when mctiers, pvptiers or subtiers are down
