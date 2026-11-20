@@ -198,3 +198,9 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Improved error logs and fixed flooding
 > - Added Discord profile button in player search result screen (taken from mctiers api)
 > - Improved retry strategies when mctiers, pvptiers or subtiers are down
+
+#### Version 0.9.2:
+> - 26.4 (snapshot-10) support
+> - Updated dependencies
+> - Added better command suggestion when typing "-"
+> - Separated "/tiers -help" and "/tiers -debug" into 2 different commands (instead of doing the same thing)
