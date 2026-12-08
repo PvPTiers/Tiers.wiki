@@ -204,3 +204,10 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Updated dependencies
 > - Added better command suggestion when typing "-"
 > - Separated "/tiers -help" and "/tiers -debug" into 2 different commands (instead of doing the same thing)
+
+#### Version 0.9.3:
+> - 26.4 support
+> - Updated dependencies
+> - Now Discord profile icon appears with only Subtiers available (instead of only MCTiers)
+> - Adapted to new Subtiers API
+> - Now /tiers 'list of names' do not contain duplicates
