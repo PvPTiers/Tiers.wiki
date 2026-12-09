@@ -208,6 +208,6 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 #### Version 0.9.3:
 > - 26.4 support
 > - Updated dependencies
-> - Now Discord profile icon appears with only Subtiers available (instead of only MCTiers)
-> - Adapted to new Subtiers API
-> - Now /tiers 'list of names' do not contain duplicates
+> - Discord profile icon also appears with Subtiers profile available (instead of only MCTiers)
+> - Adapted to new Subtiers bulk API
+> - Now "/tiers ..." player suggestions do not contain duplicates
