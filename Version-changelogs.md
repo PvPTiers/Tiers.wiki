@@ -211,3 +211,4 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Discord profile icon also appears with Subtiers profile available (instead of only MCTiers)
 > - Adapted to new Subtiers bulk API
 > - Now "/tiers ..." player suggestions do not contain duplicates
+> - Dropped support for 1.21.10 and under. < 5% of all downloads
