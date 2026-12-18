@@ -206,7 +206,7 @@ To better acknowledge in-depth changes, see [invividual commits](https://github.
 > - Separated "/tiers -help" and "/tiers -debug" into 2 different commands (instead of doing the same thing)
 
 #### Version 0.9.3:
-> - 26.4 support
+> - 26.4 & 26.4.1 support
 > - Updated dependencies
 > - Discord profile icon also appears with Subtiers profile available (instead of only MCTiers)
 > - Adapted to new Subtiers bulk API
